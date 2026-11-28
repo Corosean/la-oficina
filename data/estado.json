@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-28T21:27",
+  "actualizado": "2026-11-28T23:20",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -519,7 +519,7 @@
         "cola_baja": 2
       },
       "abiertos": 34,
-      "revisado": "2026-11-28T21:13"
+      "revisado": "2026-11-28T23:07"
     }
   },
   "analiticas_avisos": [
