@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-28T20:59",
+  "actualizado": "2026-11-28T21:27",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -468,7 +468,7 @@
         "fecha": "2026-11-28T00:15",
         "tipo": "cola_baja",
         "cuenta": null,
-        "detalle": "@elporquesecreto: 6 vídeos (2.0 días)",
+        "detalle": "@elporquesecreto: 5 vídeos (1.7 días)",
         "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
       },
       {
@@ -504,7 +504,7 @@
         "tipo": "video_apartado",
         "cuenta": "enlamejorparte",
         "detalle": "historia_inquilino_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedEr…",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_inquilino» tiene 3 capít…"
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_inquilino» tiene 2 capít…"
       }
     ],
     "resueltos_hoy": 2,
@@ -519,7 +519,7 @@
         "cola_baja": 2
       },
       "abiertos": 34,
-      "revisado": "2026-11-28T20:21"
+      "revisado": "2026-11-28T21:13"
     }
   },
   "analiticas_avisos": [
