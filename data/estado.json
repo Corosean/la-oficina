@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-29T22:24",
+  "actualizado": "2026-11-29T23:30",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -443,7 +443,7 @@
         "fecha": "2026-11-29T00:04",
         "tipo": "cola_baja",
         "cuenta": null,
-        "detalle": "@elporquesecreto: 3 vídeos (1.0 días)",
+        "detalle": "@elporquesecreto: 2 vídeos (0.7 días)",
         "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
       },
       {
@@ -482,25 +482,25 @@
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 8 capítulo(s)…"
       },
       {
-        "fecha": "2026-11-29T21:16",
+        "fecha": "2026-11-29T22:12",
         "tipo": "sin_publicar",
-        "cuenta": "elporquesecreto",
+        "cuenta": "enlamejorparte",
         "detalle": "Lleva 2 de 3 publicaciones a esta hora. Último error: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFa…",
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 7,
+    "resueltos_hoy": 9,
     "semana": {
       "por_tipo": {
         "video_apartado": 19,
-        "sin_publicar": 30,
-        "ejecucion_fallida": 13,
+        "sin_publicar": 31,
+        "ejecucion_fallida": 14,
         "cuenta_frenada": 8,
         "token": 8,
         "cola_baja": 3
       },
       "abiertos": 40,
-      "revisado": "2026-11-29T21:16"
+      "revisado": "2026-11-29T23:11"
     }
   },
   "analiticas_avisos": [
