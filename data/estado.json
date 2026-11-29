@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-29T10:04",
+  "actualizado": "2026-11-29T10:33",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -462,14 +462,14 @@
         "fecha": "2026-11-29T00:04",
         "tipo": "cola_baja",
         "cuenta": null,
-        "detalle": "@elporquesecreto: 5 vídeos (1.7 días)",
+        "detalle": "@elporquesecreto: 4 vídeos (1.3 días)",
         "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
       },
       {
         "fecha": "2026-11-29T00:04",
         "tipo": "cuenta_frenada",
         "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 6 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "detalle": "Frenada hace 7 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
         "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
       },
       {
@@ -498,7 +498,7 @@
         "tipo": "video_apartado",
         "cuenta": "enlamejorparte",
         "detalle": "historia_inquilino_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedEr…",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_inquilino» tiene 2 capít…"
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_inquilino» tiene 1 capít…"
       }
     ],
     "resueltos_hoy": 0,
@@ -512,7 +512,7 @@
         "cola_baja": 3
       },
       "abiertos": 39,
-      "revisado": "2026-11-29T08:41"
+      "revisado": "2026-11-29T10:13"
     }
   },
   "analiticas_avisos": [
