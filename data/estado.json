@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-30T00:09",
+  "actualizado": "2026-11-30T00:55",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -44,19 +44,19 @@
       "tiktok_programado_hasta": "2026-11-21",
       "analiticas": {
         "seguidores": 13,
-        "vistas_media": 190,
-        "retencion_media_pct": 28.7,
+        "vistas_media": 189,
+        "retencion_media_pct": 21.2,
         "mejor_reel": {
           "video": "porque_fotos_serias",
           "enlace": "https://www.instagram.com/reel/DgIuSirkfhL/",
           "views": 547
         },
-        "medido": "2026-11-29T00:51",
+        "medido": "2026-11-30T00:55",
         "reels_medidos": 20,
-        "vistas_total": 3809,
-        "likes": 102,
-        "compartidos": 1,
-        "guardados": 7,
+        "vistas_total": 3776,
+        "likes": 79,
+        "compartidos": 2,
+        "guardados": 4,
         "comentarios": 0,
         "top": [
           {
@@ -67,18 +67,18 @@
             "compartidos": 0
           },
           {
+            "video": "porque_sal_hielo",
+            "enlace": "https://www.instagram.com/reel/DgTA2ypi5aK/",
+            "vistas": 412,
+            "retencion": 23.6,
+            "compartidos": 1
+          },
+          {
             "video": "porque_helado_cabeza",
             "enlace": "https://www.instagram.com/reel/DgKQI62T0_T/",
             "vistas": 287,
             "retencion": 36.8,
             "compartidos": 0
-          },
-          {
-            "video": "porque_voz_grabada",
-            "enlace": "https://www.instagram.com/reel/DgCxxV8AaGf/",
-            "vistas": 265,
-            "retencion": 18.3,
-            "compartidos": 1
           }
         ]
       }
@@ -236,17 +236,17 @@
       "tiktok_programado_hasta": "2026-11-19",
       "analiticas": {
         "seguidores": 9,
-        "vistas_media": 168,
+        "vistas_media": 171,
         "retencion_media_pct": 19.3,
         "mejor_reel": {
           "video": "historia_armario_p2",
           "enlace": "https://www.instagram.com/reel/DgFBNqdkSAu/",
           "views": 323
         },
-        "medido": "2026-11-29T00:51",
+        "medido": "2026-11-30T00:55",
         "reels_medidos": 20,
-        "vistas_total": 3369,
-        "likes": 62,
+        "vistas_total": 3421,
+        "likes": 60,
         "compartidos": 4,
         "guardados": 2,
         "comentarios": 1,
@@ -433,48 +433,6 @@
   "incidentes": {
     "abiertos": [
       {
-        "fecha": "2026-11-28T00:15",
-        "tipo": "video_apartado",
-        "cuenta": "enlamejorparte",
-        "detalle": "historia_inquilino_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedEr…",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_inquilino» tiene 2 capít…"
-      },
-      {
-        "fecha": "2026-11-29T00:04",
-        "tipo": "cola_baja",
-        "cuenta": null,
-        "detalle": "@elporquesecreto: 2 vídeos (0.7 días)",
-        "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
-      },
-      {
-        "fecha": "2026-11-29T00:04",
-        "tipo": "cuenta_frenada",
-        "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 7 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
-        "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
-      },
-      {
-        "fecha": "2026-11-29T00:04",
-        "tipo": "token",
-        "cuenta": "patasarriba.historias",
-        "detalle": "El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
-        "accion": "renueva el token de Meta (GUIA_AGT10_PUBLICADOR.txt) y pulsa «activar» en Actions"
-      },
-      {
-        "fecha": "2026-11-29T00:04",
-        "tipo": "video_apartado",
-        "cuenta": "patasarriba.historias",
-        "detalle": "perros_ojos_azulados apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedErr…",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad"
-      },
-      {
-        "fecha": "2026-11-29T00:04",
-        "tipo": "video_apartado",
-        "cuenta": "elporquesecreto",
-        "detalle": "porque_mosquitos_pican apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedE…",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad"
-      },
-      {
         "fecha": "2026-11-29T00:04",
         "tipo": "video_apartado",
         "cuenta": "enlamejorparte",
@@ -487,20 +445,62 @@
         "cuenta": "enlamejorparte",
         "detalle": "Lleva 2 de 3 publicaciones a esta hora. Último error: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFa…",
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
+      },
+      {
+        "fecha": "2026-11-30T00:08",
+        "tipo": "cola_baja",
+        "cuenta": null,
+        "detalle": "@elporquesecreto: 2 vídeos (0.7 días)",
+        "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
+      },
+      {
+        "fecha": "2026-11-30T00:08",
+        "tipo": "cuenta_frenada",
+        "cuenta": "patasarriba.historias",
+        "detalle": "Frenada hace 7 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
+      },
+      {
+        "fecha": "2026-11-30T00:08",
+        "tipo": "token",
+        "cuenta": "patasarriba.historias",
+        "detalle": "El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "accion": "renueva el token de Meta (GUIA_AGT10_PUBLICADOR.txt) y pulsa «activar» en Actions"
+      },
+      {
+        "fecha": "2026-11-30T00:08",
+        "tipo": "video_apartado",
+        "cuenta": "patasarriba.historias",
+        "detalle": "perros_ojos_azulados apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedErr…",
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad"
+      },
+      {
+        "fecha": "2026-11-30T00:08",
+        "tipo": "video_apartado",
+        "cuenta": "elporquesecreto",
+        "detalle": "porque_mosquitos_pican apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedE…",
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad"
+      },
+      {
+        "fecha": "2026-11-30T00:08",
+        "tipo": "video_apartado",
+        "cuenta": "enlamejorparte",
+        "detalle": "historia_bus_p1 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 8 capítulo(s)…"
       }
     ],
-    "resueltos_hoy": 0,
+    "resueltos_hoy": 1,
     "semana": {
       "por_tipo": {
-        "video_apartado": 19,
-        "sin_publicar": 31,
-        "ejecucion_fallida": 14,
         "cuenta_frenada": 8,
         "token": 8,
-        "cola_baja": 3
+        "video_apartado": 20,
+        "sin_publicar": 24,
+        "ejecucion_fallida": 11,
+        "cola_baja": 4
       },
-      "abiertos": 40,
-      "revisado": "2026-11-29T23:11"
+      "abiertos": 41,
+      "revisado": "2026-11-30T00:08"
     }
   },
   "analiticas_avisos": [
