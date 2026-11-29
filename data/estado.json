@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-29T10:33",
+  "actualizado": "2026-11-29T15:17",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -17,8 +17,8 @@
         "20:00"
       ],
       "banco": 4,
-      "luz": "verde",
-      "motivo": "Publica sola.",
+      "luz": "roja",
+      "motivo": "Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} ",
       "ultimo_publicado": {
         "video": "porque_tripa_ruido",
         "fecha": "2026-11-29",
@@ -203,8 +203,8 @@
         "20:00"
       ],
       "banco": 10,
-      "luz": "verde",
-      "motivo": "Publica sola.",
+      "luz": "roja",
+      "motivo": "Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} ",
       "ultimo_publicado": {
         "video": "historia_inquilino_p11",
         "fecha": "2026-11-29",
@@ -501,18 +501,18 @@
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_inquilino» tiene 1 capít…"
       }
     ],
-    "resueltos_hoy": 0,
+    "resueltos_hoy": 1,
     "semana": {
       "por_tipo": {
         "video_apartado": 19,
-        "sin_publicar": 25,
+        "sin_publicar": 26,
         "ejecucion_fallida": 10,
         "cuenta_frenada": 8,
         "token": 8,
         "cola_baja": 3
       },
       "abiertos": 39,
-      "revisado": "2026-11-29T10:13"
+      "revisado": "2026-11-29T14:28"
     }
   },
   "analiticas_avisos": [
