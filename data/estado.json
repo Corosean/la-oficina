@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-29T21:15",
+  "actualizado": "2026-11-29T21:50",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -16,24 +16,18 @@
         "14:00",
         "20:00"
       ],
-      "banco": 3,
-      "luz": "roja",
-      "motivo": "Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} ",
+      "banco": 2,
+      "luz": "ambar",
+      "motivo": "Solo 2 guion(es) en el banco (mínimo 3).",
       "ultimo_publicado": {
-        "video": "porque_estelas_avion",
+        "video": "porque_olvido_puerta",
         "fecha": "2026-11-29",
-        "hora": "15:39",
-        "enlace": "https://www.instagram.com/reel/DgVED0lBo1m/",
+        "hora": "21:30",
+        "enlace": "https://www.instagram.com/reel/DgVsOprpgsn/",
         "via": "api"
       },
-      "publicados_ig": 40,
+      "publicados_ig": 41,
       "proximas": [
-        {
-          "video": "porque_olvido_puerta",
-          "fecha": "2026-11-29",
-          "hora": "20:00",
-          "via": "automatica"
-        },
         {
           "video": "porque_teclado_qwerty",
           "fecha": "2026-11-30",
@@ -477,36 +471,36 @@
         "fecha": "2026-11-29T00:04",
         "tipo": "video_apartado",
         "cuenta": "elporquesecreto",
-        "detalle": "porque_estelas_avion apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedErr…",
+        "detalle": "porque_mosquitos_pican apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedE…",
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad"
       },
       {
         "fecha": "2026-11-29T00:04",
         "tipo": "video_apartado",
         "cuenta": "enlamejorparte",
-        "detalle": "historia_inquilino_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedEr…",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad"
+        "detalle": "historia_bus_p1 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 8 capítulo(s)…"
       },
       {
-        "fecha": "2026-11-29T20:23",
+        "fecha": "2026-11-29T21:16",
         "tipo": "sin_publicar",
-        "cuenta": "enlamejorparte",
+        "cuenta": "elporquesecreto",
         "detalle": "Lleva 2 de 3 publicaciones a esta hora. Último error: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFa…",
-        "accion": "el publicador está en marcha pero lleva 23 min: lo vigilo"
+        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 5,
+    "resueltos_hoy": 7,
     "semana": {
       "por_tipo": {
         "video_apartado": 19,
-        "sin_publicar": 29,
-        "ejecucion_fallida": 12,
+        "sin_publicar": 30,
+        "ejecucion_fallida": 13,
         "cuenta_frenada": 8,
         "token": 8,
         "cola_baja": 3
       },
       "abiertos": 40,
-      "revisado": "2026-11-29T20:23"
+      "revisado": "2026-11-29T21:16"
     }
   },
   "analiticas_avisos": [
