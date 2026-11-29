@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-29T23:30",
+  "actualizado": "2026-11-30T00:09",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -108,31 +108,31 @@
       "proximas": [
         {
           "video": "perros_paseos_cortos",
-          "fecha": "2026-11-29",
+          "fecha": "2026-11-30",
           "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "perros_bebe_mucha_agua",
-          "fecha": "2026-11-29",
+          "fecha": "2026-11-30",
           "hora": "14:00",
           "via": "automatica"
         },
         {
           "video": "perros_cama_antes_dormir",
-          "fecha": "2026-11-29",
+          "fecha": "2026-11-30",
           "hora": "20:00",
           "via": "automatica"
         },
         {
           "video": "perros_come_hierba",
-          "fecha": "2026-11-30",
+          "fecha": "2026-12-01",
           "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "perros_confundido_casa",
-          "fecha": "2026-11-30",
+          "fecha": "2026-12-01",
           "hora": "14:00",
           "via": "automatica"
         }
@@ -204,32 +204,32 @@
       "proximas": [
         {
           "video": "historia_bus_p2",
-          "fecha": "2026-11-29",
-          "hora": "20:00",
+          "fecha": "2026-11-30",
+          "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "historia_bus_p3",
           "fecha": "2026-11-30",
-          "hora": "09:00",
+          "hora": "14:00",
           "via": "automatica"
         },
         {
           "video": "historia_bus_p4",
           "fecha": "2026-11-30",
-          "hora": "14:00",
+          "hora": "20:00",
           "via": "automatica"
         },
         {
           "video": "historia_bus_p5",
-          "fecha": "2026-11-30",
-          "hora": "20:00",
+          "fecha": "2026-12-01",
+          "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "historia_bus_p6",
           "fecha": "2026-12-01",
-          "hora": "09:00",
+          "hora": "14:00",
           "via": "automatica"
         }
       ],
@@ -300,31 +300,31 @@
       "proximas": [
         {
           "video": "dios_r2_ansiedad",
-          "fecha": "2026-11-29",
+          "fecha": "2026-11-30",
           "hora": "09:00",
           "via": "manual"
         },
         {
           "video": "dios_r3_susurro",
-          "fecha": "2026-11-29",
+          "fecha": "2026-11-30",
           "hora": "14:00",
           "via": "manual"
         },
         {
           "video": "dios_r4_confia",
-          "fecha": "2026-11-29",
+          "fecha": "2026-11-30",
           "hora": "20:00",
           "via": "manual"
         },
         {
           "video": "dios_r5_compania",
-          "fecha": "2026-11-30",
+          "fecha": "2026-12-01",
           "hora": "09:00",
           "via": "manual"
         },
         {
           "video": "dios_r6_puertas",
-          "fecha": "2026-11-30",
+          "fecha": "2026-12-01",
           "hora": "14:00",
           "via": "manual"
         }
@@ -423,8 +423,8 @@
       "pct": 0,
       "moneda": "€",
       "fecha_limite": "2027-03-15",
-      "dias": 106,
-      "por_semana": 112,
+      "dias": 105,
+      "por_semana": 113,
       "doc": "https://claude.ai/artifact/QBWL9irnSjMsqrVZinyvEH",
       "notas": "Sobremesa todo nuevo: RTX 5060 Ti 16 GB + 32 GB DDR5 + 1 TB NVMe. Lista de la compra con enlaces en el doc.",
       "luz": "ambar"
@@ -489,7 +489,7 @@
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 9,
+    "resueltos_hoy": 0,
     "semana": {
       "por_tipo": {
         "video_apartado": 19,
