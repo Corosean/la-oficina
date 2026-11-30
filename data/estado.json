@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-11-30T12:44",
+  "actualizado": "2026-11-30T15:32",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -191,8 +191,8 @@
         "20:00"
       ],
       "banco": 7,
-      "luz": "verde",
-      "motivo": "Publica sola.",
+      "luz": "roja",
+      "motivo": "Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} ",
       "ultimo_publicado": {
         "video": "historia_bus_p3",
         "fecha": "2026-11-30",
@@ -443,7 +443,7 @@
         "fecha": "2026-11-30T00:08",
         "tipo": "cola_baja",
         "cuenta": null,
-        "detalle": "@elporquesecreto: 2 vídeos (0.7 días)",
+        "detalle": "@elporquesecreto: 2 vídeos (0.7 días) · @enlamejorparte: 7 vídeos (2.3 días)",
         "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
       },
       {
@@ -479,28 +479,28 @@
         "tipo": "video_apartado",
         "cuenta": "enlamejorparte",
         "detalle": "historia_bus_p2 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 8 capítulo(s)…"
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 7 capítulo(s)…"
       },
       {
-        "fecha": "2026-11-30T10:48",
+        "fecha": "2026-11-30T14:49",
         "tipo": "sin_publicar",
-        "cuenta": "enlamejorparte",
-        "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFa…",
-        "accion": "el publicador está en marcha pero lleva 109 min: lo vigilo"
+        "cuenta": "elporquesecreto",
+        "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 3,
+    "resueltos_hoy": 7,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 20,
-        "sin_publicar": 26,
-        "ejecucion_fallida": 12,
+        "sin_publicar": 28,
+        "ejecucion_fallida": 14,
         "cola_baja": 4
       },
       "abiertos": 42,
-      "revisado": "2026-11-30T10:48"
+      "revisado": "2026-11-30T14:49"
     }
   },
   "analiticas_avisos": [
