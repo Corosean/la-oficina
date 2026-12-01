@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-01T11:47",
+  "actualizado": "2026-12-01T12:13",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -190,24 +190,18 @@
         "14:00",
         "20:00"
       ],
-      "banco": 7,
-      "luz": "roja",
-      "motivo": "Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} ",
+      "banco": 6,
+      "luz": "verde",
+      "motivo": "Publica sola.",
       "ultimo_publicado": {
-        "video": "historia_bus_p3",
-        "fecha": "2026-11-30",
-        "hora": "12:40",
-        "enlace": "https://www.instagram.com/reel/DgXUYBhMMDc/",
+        "video": "historia_bus_p4",
+        "fecha": "2026-12-01",
+        "hora": "12:13",
+        "enlace": "https://www.instagram.com/reel/DgZ2DXXtpEW/",
         "via": "api"
       },
-      "publicados_ig": 42,
+      "publicados_ig": 43,
       "proximas": [
-        {
-          "video": "historia_bus_p4",
-          "fecha": "2026-12-01",
-          "hora": "09:00",
-          "via": "automatica"
-        },
         {
           "video": "historia_bus_p5",
           "fecha": "2026-12-01",
@@ -230,6 +224,12 @@
           "video": "historia_bus_p8",
           "fecha": "2026-12-02",
           "hora": "14:00",
+          "via": "automatica"
+        },
+        {
+          "video": "historia_bus_p9",
+          "fecha": "2026-12-02",
+          "hora": "20:00",
           "via": "automatica"
         }
       ],
@@ -433,13 +433,6 @@
   "incidentes": {
     "abiertos": [
       {
-        "fecha": "2026-11-30T00:08",
-        "tipo": "video_apartado",
-        "cuenta": "enlamejorparte",
-        "detalle": "historia_bus_p2 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 7 capítulo(s)…"
-      },
-      {
         "fecha": "2026-11-30T14:49",
         "tipo": "sin_publicar",
         "cuenta": "elporquesecreto",
@@ -457,7 +450,7 @@
         "fecha": "2026-12-01T01:11",
         "tipo": "cuenta_frenada",
         "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 8 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "detalle": "Frenada hace 9 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
         "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
       },
       {
@@ -487,20 +480,27 @@
         "cuenta": "enlamejorparte",
         "detalle": "historia_bus_p2 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 7 capítulo(s)…"
+      },
+      {
+        "fecha": "2026-12-01T11:56",
+        "tipo": "sin_publicar",
+        "cuenta": "enlamejorparte",
+        "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFa…",
+        "accion": "el publicador está en marcha pero lleva 177 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 1,
+    "resueltos_hoy": 3,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 21,
-        "sin_publicar": 25,
-        "ejecucion_fallida": 16,
+        "sin_publicar": 27,
+        "ejecucion_fallida": 17,
         "cola_baja": 5
       },
-      "abiertos": 44,
-      "revisado": "2026-12-01T08:41"
+      "abiertos": 45,
+      "revisado": "2026-12-01T11:56"
     }
   },
   "analiticas_avisos": [
