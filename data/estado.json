@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-01T14:49",
+  "actualizado": "2026-12-01T16:15",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -205,29 +205,23 @@
         {
           "video": "historia_bus_p5",
           "fecha": "2026-12-01",
-          "hora": "09:00",
+          "hora": "14:00",
           "via": "automatica"
         },
         {
           "video": "historia_bus_p6",
           "fecha": "2026-12-01",
-          "hora": "14:00",
-          "via": "automatica"
-        },
-        {
-          "video": "historia_bus_p7",
-          "fecha": "2026-12-01",
           "hora": "20:00",
           "via": "automatica"
         },
         {
-          "video": "historia_bus_p8",
+          "video": "historia_bus_p7",
           "fecha": "2026-12-02",
           "hora": "09:00",
           "via": "automatica"
         },
         {
-          "video": "historia_bus_p9",
+          "video": "historia_bus_p8",
           "fecha": "2026-12-02",
           "hora": "14:00",
           "via": "automatica"
@@ -449,7 +443,7 @@
         "fecha": "2026-12-01T01:11",
         "tipo": "cola_baja",
         "cuenta": null,
-        "detalle": "@elporquesecreto: 2 vídeos (0.7 días) · @enlamejorparte: 7 vídeos (2.3 días)",
+        "detalle": "@elporquesecreto: 2 vídeos (0.7 días) · @enlamejorparte: 6 vídeos (2.0 días)",
         "accion": "marcada para la tarea semanal de guiones; si urge, botón Fabricación → Hacer guiones"
       },
       {
@@ -485,7 +479,7 @@
         "tipo": "video_apartado",
         "cuenta": "enlamejorparte",
         "detalle": "historia_bus_p2 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 7 capítulo(s)…"
+        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 6 capítulo(s)…"
       },
       {
         "fecha": "2026-12-01T11:56",
@@ -495,18 +489,18 @@
         "accion": "el publicador está en marcha pero lleva 177 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 3,
+    "resueltos_hoy": 5,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 21,
-        "sin_publicar": 27,
-        "ejecucion_fallida": 17,
+        "sin_publicar": 28,
+        "ejecucion_fallida": 18,
         "cola_baja": 5
       },
       "abiertos": 45,
-      "revisado": "2026-12-01T11:56"
+      "revisado": "2026-12-01T14:28"
     }
   },
   "analiticas_avisos": [
