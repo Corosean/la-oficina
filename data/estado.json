@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-01T22:15",
+  "actualizado": "2026-12-01T22:43",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -190,24 +190,18 @@
         "14:00",
         "20:00"
       ],
-      "banco": 5,
-      "luz": "roja",
-      "motivo": "Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} ",
+      "banco": 4,
+      "luz": "verde",
+      "motivo": "Publica sola.",
       "ultimo_publicado": {
-        "video": "historia_bus_p5",
+        "video": "historia_bus_p6",
         "fecha": "2026-12-01",
-        "hora": "17:42",
-        "enlace": "https://www.instagram.com/reel/DgabtCfpYsb/",
+        "hora": "22:43",
+        "enlace": "https://www.instagram.com/reel/Dga-MIQT3Ae/",
         "via": "api"
       },
-      "publicados_ig": 44,
+      "publicados_ig": 45,
       "proximas": [
-        {
-          "video": "historia_bus_p6",
-          "fecha": "2026-12-01",
-          "hora": "20:00",
-          "via": "automatica"
-        },
         {
           "video": "historia_bus_p7",
           "fecha": "2026-12-02",
