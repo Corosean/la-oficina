@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-02T19:30",
+  "actualizado": "2026-12-02T22:18",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -190,24 +190,18 @@
         "14:00",
         "20:00"
       ],
-      "banco": 2,
+      "banco": 1,
       "luz": "ambar",
-      "motivo": "Solo 2 guion(es) en el banco (mínimo 3).",
+      "motivo": "Solo 1 guion(es) en el banco (mínimo 3).",
       "ultimo_publicado": {
-        "video": "historia_bus_p8",
+        "video": "historia_bus_p9",
         "fecha": "2026-12-02",
-        "hora": "16:22",
-        "enlace": "https://www.instagram.com/reel/Dgc3aKzqISl/",
+        "hora": "22:18",
+        "enlace": "https://www.instagram.com/reel/DgdgHYCyPo2/",
         "via": "api"
       },
-      "publicados_ig": 47,
+      "publicados_ig": 48,
       "proximas": [
-        {
-          "video": "historia_bus_p9",
-          "fecha": "2026-12-02",
-          "hora": "20:00",
-          "via": "automatica"
-        },
         {
           "video": "historia_bus_p1",
           "fecha": "2026-12-03",
@@ -467,22 +461,22 @@
         "fecha": "2026-12-02T16:36",
         "tipo": "sin_publicar",
         "cuenta": "elporquesecreto",
-        "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "detalle": "Lleva 0 de 3 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 6,
+    "resueltos_hoy": 8,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 22,
-        "sin_publicar": 32,
-        "ejecucion_fallida": 23,
+        "sin_publicar": 33,
+        "ejecucion_fallida": 24,
         "cola_baja": 6
       },
       "abiertos": 48,
-      "revisado": "2026-12-02T16:36"
+      "revisado": "2026-12-02T21:27"
     }
   },
   "analiticas_avisos": [
