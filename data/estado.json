@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-02T01:48",
+  "actualizado": "2026-12-02T11:43",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -190,24 +190,18 @@
         "14:00",
         "20:00"
       ],
-      "banco": 4,
+      "banco": 3,
       "luz": "verde",
       "motivo": "Publica sola.",
       "ultimo_publicado": {
-        "video": "historia_bus_p6",
-        "fecha": "2026-12-01",
-        "hora": "22:43",
-        "enlace": "https://www.instagram.com/reel/Dga-MIQT3Ae/",
+        "video": "historia_bus_p7",
+        "fecha": "2026-12-02",
+        "hora": "11:43",
+        "enlace": "https://www.instagram.com/reel/DgcXYE2CE7t/",
         "via": "api"
       },
-      "publicados_ig": 45,
+      "publicados_ig": 46,
       "proximas": [
-        {
-          "video": "historia_bus_p7",
-          "fecha": "2026-12-02",
-          "hora": "09:00",
-          "via": "automatica"
-        },
         {
           "video": "historia_bus_p8",
           "fecha": "2026-12-02",
@@ -427,13 +421,6 @@
   "incidentes": {
     "abiertos": [
       {
-        "fecha": "2026-12-01T01:11",
-        "tipo": "video_apartado",
-        "cuenta": "enlamejorparte",
-        "detalle": "historia_bus_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 5 capítulo(s)…"
-      },
-      {
         "fecha": "2026-12-01T17:25",
         "tipo": "sin_publicar",
         "cuenta": "elporquesecreto",
@@ -451,7 +438,7 @@
         "fecha": "2026-12-02T00:02",
         "tipo": "cuenta_frenada",
         "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 9 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "detalle": "Frenada hace 10 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
         "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
       },
       {
@@ -481,20 +468,27 @@
         "cuenta": "enlamejorparte",
         "detalle": "historia_bus_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 4 capítulo(s)…"
+      },
+      {
+        "fecha": "2026-12-02T10:56",
+        "tipo": "sin_publicar",
+        "cuenta": "enlamejorparte",
+        "detalle": "Lleva 0 de 1 publicaciones a esta hora.",
+        "accion": "el publicador está en marcha pero lleva 117 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 1,
+    "resueltos_hoy": 2,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 22,
-        "sin_publicar": 28,
+        "sin_publicar": 30,
         "ejecucion_fallida": 21,
         "cola_baja": 6
       },
-      "abiertos": 47,
-      "revisado": "2026-12-02T00:02"
+      "abiertos": 48,
+      "revisado": "2026-12-02T10:56"
     }
   },
   "analiticas_avisos": [
