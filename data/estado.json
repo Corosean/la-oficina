@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-02T00:11",
+  "actualizado": "2026-12-02T01:48",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -51,9 +51,9 @@
           "enlace": "https://www.instagram.com/reel/DgIuSirkfhL/",
           "views": 547
         },
-        "medido": "2026-12-01T01:01",
+        "medido": "2026-12-02T01:48",
         "reels_medidos": 20,
-        "vistas_total": 3801,
+        "vistas_total": 3804,
         "likes": 81,
         "compartidos": 2,
         "guardados": 4,
@@ -230,19 +230,19 @@
       "tiktok_programado_hasta": "2026-11-19",
       "analiticas": {
         "seguidores": 9,
-        "vistas_media": 158,
-        "retencion_media_pct": 18.2,
+        "vistas_media": 149,
+        "retencion_media_pct": 16.8,
         "mejor_reel": {
           "video": "subido a mano",
           "enlace": "https://www.instagram.com/reel/DgM0BNgBAmc/",
           "views": 210
         },
-        "medido": "2026-12-01T01:01",
+        "medido": "2026-12-02T01:48",
         "reels_medidos": 20,
-        "vistas_total": 3166,
-        "likes": 48,
-        "compartidos": 1,
-        "guardados": 2,
+        "vistas_total": 2981,
+        "likes": 52,
+        "compartidos": 0,
+        "guardados": 3,
         "comentarios": 0,
         "top": [
           {
@@ -253,17 +253,17 @@
             "compartidos": 0
           },
           {
-            "video": "historia_armario_p5",
-            "enlace": "https://www.instagram.com/reel/DgHnKWmD8dc/",
-            "vistas": 207,
-            "retencion": 21.6,
+            "video": "historia_inquilino_p6",
+            "enlace": "https://www.instagram.com/reel/DgP66HPqz6k/",
+            "vistas": 179,
+            "retencion": 14.2,
             "compartidos": 0
           },
           {
-            "video": "historia_armario_p8",
-            "enlace": "https://www.instagram.com/reel/DgKM0-PB3xp/",
-            "vistas": 206,
-            "retencion": 21.6,
+            "video": "historia_inquilino_p12",
+            "enlace": "https://www.instagram.com/reel/DgVKzKMy9bh/",
+            "vistas": 173,
+            "retencion": 19.1,
             "compartidos": 0
           }
         ]
