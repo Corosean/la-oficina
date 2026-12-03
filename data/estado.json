@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-03T02:07",
+  "actualizado": "2026-12-03T11:47",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -191,8 +191,8 @@
         "20:00"
       ],
       "banco": 1,
-      "luz": "ambar",
-      "motivo": "Solo 1 guion(es) en el banco (mínimo 3).",
+      "luz": "roja",
+      "motivo": "Banco vacío: hoy no hay vídeo",
       "ultimo_publicado": {
         "video": "historia_bus_p9",
         "fecha": "2026-12-02",
@@ -409,13 +409,6 @@
   "incidentes": {
     "abiertos": [
       {
-        "fecha": "2026-12-02T00:02",
-        "tipo": "video_apartado",
-        "cuenta": "enlamejorparte",
-        "detalle": "historia_bus_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
-        "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 2 capítulo(s)…"
-      },
-      {
         "fecha": "2026-12-02T16:36",
         "tipo": "sin_publicar",
         "cuenta": "elporquesecreto",
@@ -433,7 +426,7 @@
         "fecha": "2026-12-03T00:11",
         "tipo": "cuenta_frenada",
         "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 10 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "detalle": "Frenada hace 11 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
         "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
       },
       {
@@ -463,20 +456,27 @@
         "cuenta": "enlamejorparte",
         "detalle": "historia_bus_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 1 capítulo(s)…"
+      },
+      {
+        "fecha": "2026-12-03T11:05",
+        "tipo": "sin_publicar",
+        "cuenta": "enlamejorparte",
+        "detalle": "Lleva 0 de 1 publicaciones a esta hora.",
+        "accion": "el publicador está en marcha pero lleva 125 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 1,
+    "resueltos_hoy": 2,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 23,
-        "sin_publicar": 31,
+        "sin_publicar": 33,
         "ejecucion_fallida": 23,
         "cola_baja": 7
       },
-      "abiertos": 50,
-      "revisado": "2026-12-03T00:11"
+      "abiertos": 51,
+      "revisado": "2026-12-03T11:05"
     }
   },
   "analiticas_avisos": [
