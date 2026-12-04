@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-04T17:30",
+  "actualizado": "2026-12-04T21:14",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -409,13 +409,6 @@
   "incidentes": {
     "abiertos": [
       {
-        "fecha": "2026-12-03T21:27",
-        "tipo": "sin_publicar",
-        "cuenta": "enlamejorparte",
-        "detalle": "Lleva 0 de 3 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
-      },
-      {
         "fecha": "2026-12-04T00:00",
         "tipo": "cola_baja",
         "cuenta": null,
@@ -461,22 +454,29 @@
         "fecha": "2026-12-04T13:28",
         "tipo": "sin_publicar",
         "cuenta": "elporquesecreto",
-        "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "detalle": "Lleva 0 de 3 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
+      },
+      {
+        "fecha": "2026-12-04T17:26",
+        "tipo": "sin_publicar",
+        "cuenta": "enlamejorparte",
+        "detalle": "Lleva 0 de 3 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 9,
+    "resueltos_hoy": 10,
     "semana": {
       "por_tipo": {
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 38,
-        "ejecucion_fallida": 31,
+        "sin_publicar": 39,
+        "ejecucion_fallida": 32,
         "cola_baja": 8
       },
-      "abiertos": 55,
-      "revisado": "2026-12-04T15:40"
+      "abiertos": 56,
+      "revisado": "2026-12-04T20:34"
     }
   },
   "analiticas_avisos": [
