@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-04T00:11",
+  "actualizado": "2026-12-04T02:23",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -51,9 +51,9 @@
           "enlace": "https://www.instagram.com/reel/DgIuSirkfhL/",
           "views": 547
         },
-        "medido": "2026-12-03T02:06",
+        "medido": "2026-12-04T02:22",
         "reels_medidos": 20,
-        "vistas_total": 3806,
+        "vistas_total": 3808,
         "likes": 81,
         "compartidos": 2,
         "guardados": 4,
@@ -212,16 +212,16 @@
       "tiktok_programado_hasta": "2026-11-19",
       "analiticas": {
         "seguidores": 9,
-        "vistas_media": 141,
-        "retencion_media_pct": 17.1,
+        "vistas_media": 144,
+        "retencion_media_pct": 17.2,
         "mejor_reel": {
           "video": "historia_inquilino_p6",
           "enlace": "https://www.instagram.com/reel/DgP66HPqz6k/",
           "views": 179
         },
-        "medido": "2026-12-03T02:06",
+        "medido": "2026-12-04T02:22",
         "reels_medidos": 20,
-        "vistas_total": 2816,
+        "vistas_total": 2879,
         "likes": 49,
         "compartidos": 0,
         "guardados": 3,
