@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-05T21:18",
+  "actualizado": "2026-12-05T21:29",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -465,7 +465,7 @@
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 11,
+    "resueltos_hoy": 12,
     "semana": {
       "por_tipo": {
         "cola_baja": 8,
@@ -473,10 +473,10 @@
         "token": 8,
         "video_apartado": 24,
         "sin_publicar": 41,
-        "ejecucion_fallida": 37
+        "ejecucion_fallida": 38
       },
       "abiertos": 58,
-      "revisado": "2026-12-05T20:22"
+      "revisado": "2026-12-05T21:15"
     }
   },
   "analiticas_avisos": [
