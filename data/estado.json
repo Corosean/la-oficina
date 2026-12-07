@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-07T00:54",
+  "actualizado": "2026-12-07T10:34",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -476,7 +476,7 @@
         "sin_publicar": 39
       },
       "abiertos": 59,
-      "revisado": "2026-12-07T00:07"
+      "revisado": "2026-12-07T09:06"
     }
   },
   "analiticas_avisos": [
