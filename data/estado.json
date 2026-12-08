@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-08T23:30",
+  "actualizado": "2026-12-09T00:24",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -30,13 +30,13 @@
       "proximas": [
         {
           "video": "porque_teclado_qwerty",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "porque_mosquitos_pican",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "14:00",
           "via": "automatica"
         }
@@ -108,31 +108,31 @@
       "proximas": [
         {
           "video": "perros_paseos_cortos",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "perros_bebe_mucha_agua",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "14:00",
           "via": "automatica"
         },
         {
           "video": "perros_cama_antes_dormir",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "20:00",
           "via": "automatica"
         },
         {
           "video": "perros_come_hierba",
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-10",
           "hora": "09:00",
           "via": "automatica"
         },
         {
           "video": "perros_confundido_casa",
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-10",
           "hora": "14:00",
           "via": "automatica"
         }
@@ -204,7 +204,7 @@
       "proximas": [
         {
           "video": "historia_bus_p1",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "09:00",
           "via": "automatica"
         }
@@ -276,31 +276,31 @@
       "proximas": [
         {
           "video": "dios_r2_ansiedad",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "09:00",
           "via": "manual"
         },
         {
           "video": "dios_r3_susurro",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "14:00",
           "via": "manual"
         },
         {
           "video": "dios_r4_confia",
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "hora": "20:00",
           "via": "manual"
         },
         {
           "video": "dios_r5_compania",
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-10",
           "hora": "09:00",
           "via": "manual"
         },
         {
           "video": "dios_r6_puertas",
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-10",
           "hora": "14:00",
           "via": "manual"
         }
@@ -399,8 +399,8 @@
       "pct": 0,
       "moneda": "€",
       "fecha_limite": "2027-03-15",
-      "dias": 97,
-      "por_semana": 123,
+      "dias": 96,
+      "por_semana": 124,
       "doc": "https://claude.ai/artifact/QBWL9irnSjMsqrVZinyvEH",
       "notas": "Sobremesa todo nuevo: RTX 5060 Ti 16 GB + 32 GB DDR5 + 1 TB NVMe. Lista de la compra con enlaces en el doc.",
       "luz": "ambar"
@@ -465,7 +465,7 @@
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 11,
+    "resueltos_hoy": 0,
     "semana": {
       "por_tipo": {
         "ejecucion_fallida": 53,
