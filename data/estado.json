@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-09T11:24",
+  "actualizado": "2026-12-09T11:28",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -426,7 +426,7 @@
         "fecha": "2026-12-09T00:24",
         "tipo": "cuenta_frenada",
         "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 16 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "detalle": "Frenada hace 17 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
         "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
       },
       {
@@ -462,21 +462,21 @@
         "tipo": "sin_publicar",
         "cuenta": "enlamejorparte",
         "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "el publicador está en marcha pero lleva 23 min: lo vigilo"
+        "accion": "el publicador está en marcha pero lleva 137 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 2,
+    "resueltos_hoy": 4,
     "semana": {
       "por_tipo": {
-        "ejecucion_fallida": 49,
+        "ejecucion_fallida": 50,
         "cola_baja": 8,
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 43
+        "sin_publicar": 44
       },
       "abiertos": 62,
-      "revisado": "2026-12-09T09:23"
+      "revisado": "2026-12-09T11:16"
     }
   },
   "analiticas_avisos": [
