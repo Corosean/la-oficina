@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-09T13:06",
+  "actualizado": "2026-12-09T15:58",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -458,25 +458,25 @@
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 1 capítulo(s)…"
       },
       {
-        "fecha": "2026-12-09T09:23",
+        "fecha": "2026-12-09T12:59",
         "tipo": "sin_publicar",
-        "cuenta": "enlamejorparte",
-        "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "el publicador está en marcha pero lleva 137 min: lo vigilo"
+        "cuenta": "elporquesecreto",
+        "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 4,
+    "resueltos_hoy": 8,
     "semana": {
       "por_tipo": {
-        "ejecucion_fallida": 50,
+        "ejecucion_fallida": 52,
         "cola_baja": 8,
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 44
+        "sin_publicar": 46
       },
       "abiertos": 62,
-      "revisado": "2026-12-09T11:16"
+      "revisado": "2026-12-09T15:13"
     }
   },
   "analiticas_avisos": [
