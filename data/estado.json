@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-09T01:10",
+  "actualizado": "2026-12-09T10:58",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -409,13 +409,6 @@
   "incidentes": {
     "abiertos": [
       {
-        "fecha": "2026-12-08T13:26",
-        "tipo": "sin_publicar",
-        "cuenta": "elporquesecreto",
-        "detalle": "Lleva 0 de 3 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
-      },
-      {
         "fecha": "2026-12-08T17:30",
         "tipo": "sin_publicar",
         "cuenta": "enlamejorparte",
@@ -463,9 +456,16 @@
         "cuenta": "enlamejorparte",
         "detalle": "historia_bus_p5 apartado tras 3 intentos: Subida rechazada (HTTP 400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', …",
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 1 capítulo(s)…"
+      },
+      {
+        "fecha": "2026-12-09T09:23",
+        "tipo": "sin_publicar",
+        "cuenta": "enlamejorparte",
+        "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "accion": "el publicador está en marcha pero lleva 23 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 1,
+    "resueltos_hoy": 2,
     "semana": {
       "por_tipo": {
         "ejecucion_fallida": 49,
@@ -473,10 +473,10 @@
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 41
+        "sin_publicar": 43
       },
-      "abiertos": 61,
-      "revisado": "2026-12-09T00:24"
+      "abiertos": 62,
+      "revisado": "2026-12-09T09:23"
     }
   },
   "analiticas_avisos": [
