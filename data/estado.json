@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-10T12:09",
+  "actualizado": "2026-12-10T15:58",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -426,7 +426,7 @@
         "fecha": "2026-12-10T00:30",
         "tipo": "cuenta_frenada",
         "cuenta": "patasarriba.historias",
-        "detalle": "Frenada hace 17 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
+        "detalle": "Frenada hace 18 días: El token no da acceso a @patasarriba.historias. ¿Está vinculada a su Página y la marcaste al generar el token?",
         "accion": "no la toco: abre la app de Instagram en el móvil y mira si hay aviso o apelación"
       },
       {
@@ -458,25 +458,25 @@
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 1 capítulo(s)…"
       },
       {
-        "fecha": "2026-12-10T09:36",
+        "fecha": "2026-12-10T13:57",
         "tipo": "sin_publicar",
-        "cuenta": "enlamejorparte",
+        "cuenta": "elporquesecreto",
         "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "el publicador está en marcha pero lleva 37 min: lo vigilo"
+        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 2,
+    "resueltos_hoy": 6,
     "semana": {
       "por_tipo": {
-        "ejecucion_fallida": 51,
+        "ejecucion_fallida": 53,
         "cola_baja": 8,
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 44
+        "sin_publicar": 46
       },
       "abiertos": 63,
-      "revisado": "2026-12-10T09:36"
+      "revisado": "2026-12-10T13:57"
     }
   },
   "analiticas_avisos": [
