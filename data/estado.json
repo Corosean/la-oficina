@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-10T16:20",
+  "actualizado": "2026-12-10T16:27",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -461,22 +461,22 @@
         "fecha": "2026-12-10T13:57",
         "tipo": "sin_publicar",
         "cuenta": "elporquesecreto",
-        "detalle": "Lleva 0 de 1 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
         "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
-    "resueltos_hoy": 6,
+    "resueltos_hoy": 8,
     "semana": {
       "por_tipo": {
-        "ejecucion_fallida": 53,
+        "ejecucion_fallida": 54,
         "cola_baja": 8,
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 46
+        "sin_publicar": 47
       },
       "abiertos": 63,
-      "revisado": "2026-12-10T13:57"
+      "revisado": "2026-12-10T16:12"
     }
   },
   "analiticas_avisos": [
