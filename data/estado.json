@@ -458,11 +458,11 @@
         "accion": "la cola lo salta; hay que fabricarlo a mano y pasarle control-calidad · ojo: la serie «historia_bus» tiene 1 capítulo(s)…"
       },
       {
-        "fecha": "2026-12-18T15:06",
+        "fecha": "2026-12-18T23:54",
         "tipo": "sin_publicar",
-        "cuenta": "enlamejorparte",
-        "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "el publicador está en marcha pero lleva 664 min: lo vigilo"
+        "cuenta": "elporquesecreto",
+        "detalle": "Lleva 0 de 3 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
+        "accion": "ya relancé 2 veces hoy y sigue sin salir: necesita una persona"
       }
     ],
     "resueltos_hoy": 0,
@@ -472,11 +472,11 @@
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 35,
-        "ejecucion_fallida": 29
+        "sin_publicar": 36,
+        "ejecucion_fallida": 30
       },
       "abiertos": 60,
-      "revisado": "2026-12-18T20:04"
+      "revisado": "2026-12-18T23:54"
     }
   },
   "analiticas_avisos": [
