@@ -1,7 +1,7 @@
 {
   "_formato": "Ver oficina/README.md. Sin tokens ni datos privados.",
   "version": 1,
-  "actualizado": "2026-12-18T20:10",
+  "actualizado": "2026-12-18T23:44",
   "zona_horaria": "Europe/Madrid",
   "luz_general": "roja",
   "cuentas": {
@@ -462,21 +462,21 @@
         "tipo": "sin_publicar",
         "cuenta": "enlamejorparte",
         "detalle": "Lleva 0 de 2 publicaciones a esta hora. Último error: Banco vacío: hoy no hay vídeo",
-        "accion": "el publicador está en marcha pero lleva 366 min: lo vigilo"
+        "accion": "el publicador está en marcha pero lleva 664 min: lo vigilo"
       }
     ],
-    "resueltos_hoy": 1,
+    "resueltos_hoy": 3,
     "semana": {
       "por_tipo": {
         "cola_baja": 8,
         "cuenta_frenada": 8,
         "token": 8,
         "video_apartado": 24,
-        "sin_publicar": 34,
-        "ejecucion_fallida": 28
+        "sin_publicar": 35,
+        "ejecucion_fallida": 29
       },
       "abiertos": 60,
-      "revisado": "2026-12-18T15:06"
+      "revisado": "2026-12-18T20:04"
     }
   },
   "analiticas_avisos": [
